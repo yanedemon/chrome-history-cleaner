@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Очистка последних 15 минут",
+  "version": "1.0",
+  "description": "Удаляет историю, кэш и историю скачиваний за последние 15 минут",
+  "permissions": [
+    "browsingData",
+    "notifications"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {}
+}
